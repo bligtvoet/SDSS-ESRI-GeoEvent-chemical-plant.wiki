@@ -1,1 +1,1 @@
-[scenario_1_2.pdf](https://github.com/bligtvoet/SDSS-ESRI-GeoEvent-chemical-plant/files/49527/scenario_1_2.pdf)
+![scenario_1_2](https://cloud.githubusercontent.com/assets/16044518/11527239/09f311dc-98e0-11e5-9ac0-36c3cb235a40.png)
