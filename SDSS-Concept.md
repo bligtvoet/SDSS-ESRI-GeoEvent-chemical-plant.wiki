@@ -1,7 +1,1 @@
-Describe the objective of the SDSS with reference to the chosen scenario.
-List, describe and illustrate its main features, covering the different components of a SDSS:
-* User Interaction
-* Data
-* Analysis
-* Visualisation
-* Reporting
+[scenario_1_2.pdf](https://github.com/bligtvoet/SDSS-ESRI-GeoEvent-chemical-plant/files/49527/scenario_1_2.pdf)
