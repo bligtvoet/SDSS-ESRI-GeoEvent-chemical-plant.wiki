@@ -39,11 +39,24 @@ https://cloud.githubusercontent.com/assets/16044499/12172511/9b2c988e-b551-11e5-
 Image 2: The geofence buttons for the different danger zones
 
 - The middle map is the work environment of this application. Different things  can be done in this large map widget:
-1. Clicking on a person, pipe or facility gives information conform it’s id, name, normal pressure etc.. Please not that if you wish to get information on the facility you need to clink on the boundary of that facility.
+    1. Clicking on a person, pipe or facility gives information conform it’s id, name, normal pressure etc.. Please not             
+    that if you wish to get information on the facility you need to clink on the boundary of that facility.
 
-2. The color of the sensor shows if the pressure of that sensor is reaching either dangerously high or low levels. As mentioned earlier if a sensor is above or below a set pressure it will be shown in a separate widget as well. A geofence can also be activated in the map by clicking on a sensor, a popup will appear along with one of the buttons from image 2. If you wish to choose a different danger level you can navigate through the buttons in the popup in the same way as in the widget which reports sensor warnings. To deactivate the geofence click on the same button that you used to create the geofence. 
+    2. The color of the sensor shows if the pressure of that sensor is reaching either dangerously high or low levels. As   
+    mentioned earlier if a sensor is above or below a set pressure it will be shown in a separate widget as well. A  
+    geofence can also be activated in the map by clicking on a sensor, a popup will appear along with one of the buttons 
+    from image 2. If you wish to choose a different danger level you can navigate through the buttons in the popup in the 
+    same way as in the widget which reports sensor warnings. To deactivate the geofence click on the same button that you 
+    used to create the geofence. 
 
-3 . Most doors on the map are closed to protect vulnerable installations. If a person wants to access these areas, the controller needs to open the door. GPS data is used to simulate people walking around the installations. Since this data is premade it will not react to closed door by stopping, instead people will continue on through closed doors. In a real life scenario the opening and closing of virtual doors will have an effect on the real world doors which in turn will of course influence the behavior of people. Therefore this problem is only present in our simulated case. To open or close a door click on the geometry of the door. A popup will appear with an image of a door the image can be clicked and the door will be changed from closed to open or the other way around. If a door is currently open the image will be one of a closed door while if the door is closed the image will depict an open door (image 3).
+    3. Most doors on the map are closed to protect vulnerable installations. If a person wants to access these areas, the 
+    controller needs to open the door. GPS data is used to simulate people walking around the installations. Since this 
+    data is premade it will not react to closed door by stopping, instead people will continue on through closed doors. In 
+    a real life scenario the opening and closing of virtual doors will have an effect on the real world doors which in 
+    turn will of course influence the behavior of people. Therefore this problem is only present in our simulated case. To 
+    open or close a door click on the geometry of the door. A popup will appear with an image of a door the image can be 
+    clicked and the door will be changed from closed to open or the other way around. If a door is currently open the 
+    image will be one of a closed door while if the door is closed the image will depict an open door (image 3).
 
 ![dashboard_2](https://cloud.githubusercontent.com/assets/16044499/12173373/bf0a3a0e-b556-11e5-8863-34ace686ac0b.PNG)      
 Image 3: the popup of a currently closed door
