@@ -1,6 +1,6 @@
 Korte uitleg programma???
 ## The Program
-Because we have used ArcGIS for server with the GeoEvent Extension we have not created a QGis plugin. This software needs to be installed on the computer of the user so the testing will happen on the computer of the developers.
+Because we have used ArcGIS for server with the GeoEvent Extension we have not created a QGis plugin. The ArcGIS software needs to be installed on the computer of the user so the testing will happen on the computer of the developers.
 ## The user interface
 In front of you the application is opened and running. The application interface is created in the Operations Dashboard program. This program is still developing so not all the wanted interface features could be implemented. The visible interface is not the desired user interface but the minimum viable solution. The desired user interface is described in chapter 4. Interface.
 ## Capabilities of the program
