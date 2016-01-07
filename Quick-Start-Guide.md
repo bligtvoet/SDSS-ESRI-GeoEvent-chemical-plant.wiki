@@ -14,9 +14,9 @@ In front of you the application is opened and running. The application interface
 - The lowest screen at the right shows which sensors have a dangerously high or low pressure. When a sensor is detected the operator can decide if a safety zone (geofence) is needed. The operator can choose for a 1, 2 or 3 danger zone. Clicking on the round image will activate the geofence. Clicking on the small arrow at the right will select another danger level. When this screen is empty there are no sensors with a dangerous pressure.
 
 - The middle map is the work environment of this application. There can be done different things in the middle screen.
-1. clicking in the main screen on a person, pipe or facility gives information conform it’s id, name, normal pressure enz.
+1. clicking in the main screen on a person, pipe or facility gives information conform it’s id, name, normal pressure        enz.
 
-2. The colour of the sensor shows if the sensor has a dangerous pressure. If a dot is red it will be shown in the right screen. When clicking on the picture below this, a small geofence is activated. If you want to turn of the geofence click it again. When you click on the small arrow on the side a bigger Geofence can be selected.
+2. The colour of the sensor shows if the sensor has a dangerous pressure. If a dot is red it will be shown in the   right screen. When clicking on the picture below this, a small geofence is activated. If you want to turn of the geofence click it again. When you click on the small arrow on the side a bigger Geofence can be selected.
 
 3.	When a geofence is active every person who is entering the area, or is inside the area will pop up in the middle screen. When a gear level is less than the necessary danger level, an e-mail notification is sent to the person incide the geofence
 
@@ -24,6 +24,9 @@ In front of you the application is opened and running. The application interface
 
 ## The programmed scenario
 
-Imagine you are just started with your shift at the chemical plant. Everything looks normal. A worker wants to access an area closed with a door so stay alert and open the door in time! 
+Imagine you are just started with your shift at the chemical plant. Everything looks normal. A worker wants to access an area closed with a door so stay alert and open the door in time!
+
 The pressure in a sensor gets dangerously high and turns red. It is so dangerous that you must activate a level 2 geofence. The person who just entered the ‘danger zone’ gets a message that he should leave the area. Automatically a employee who can fix the problem will get a message and goes from the mess hall to the sensor to fix the sensor.
 After a while the sensor turns green and you can decide to deactivate the geofence. The rest of the day went fine and no incidents emerged.
+
+https://cloud.githubusercontent.com/assets/16044518/12169975/3477f7aa-b53d-11e5-84e2-fa984af9cf94.PNG
