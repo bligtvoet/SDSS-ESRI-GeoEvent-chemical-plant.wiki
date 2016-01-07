@@ -12,7 +12,7 @@ The rest of the day went fine and no incidents emerged. You went home reassured 
 
 ## The Program
 
-The scenario runs on the Operations Dashboard program provided for free. However for all services to work ArcGIS for server is also needed. In our case all programs and services run via localhost. Therefore the application can only be run on the computers of the developer.
+The scenario runs on the Operations Dashboard program provided for free. However for all services to work ArcGIS for server is also needed. In this case all programs and services run via localhost, therefore the application can only be run on the computers of the developer.
 
 ## The user interface
 In front of you the application is opened and running. The application interface is created in the Operations Dashboard program. This program is still in development so not all the wanted interface features could be implemented. Therefore the visible interface is not the desired user interface but the minimum viable solution. The desired user interface is described in chapter 4: User Interface.
