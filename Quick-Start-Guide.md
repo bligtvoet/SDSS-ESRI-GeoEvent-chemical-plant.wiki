@@ -16,6 +16,7 @@ What can this application do? 1. clicking twice on the presseure sensor makes th
 1.	clicking in the main screen on a person, pipe or facility gives information conform it’s id, name, normal pressure enz.
 
 2.	The colour of the sensor shows if the sensor has a dangerous pressure. If a dot is red it will be shown in the right screen. When clicking on the picture below this, a small geofence is activated. If you want to turn of the geofence click it again. When you click on the small arrow on the side a bigger Geofence can be selected.
+
 3.	When a geofence is active every person who is entering the area, or is inside the area will pop up in the middle screen. When a gear level is less than the necessary danger level, an e-mail notification is sent to the person incide the geofence
 4.	The doors on the map are standard closed to protect vulnerable installations. If a person wants to access these areas, the controller needs to open the door. Because this is a simulation, persons will not wait for a closed door but run right through it.
 ## The pre programmed scenario
