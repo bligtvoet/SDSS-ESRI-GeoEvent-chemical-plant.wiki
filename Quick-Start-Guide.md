@@ -25,12 +25,14 @@ This is a small explenation of the available widgets in the application. The int
 4.	The doors on the map are standard closed to protect vulnerable installations. If a person wants to access these areas, the controller needs to open the door. Because this is a simulation, persons will not wait for a closed door but run right through it.
 
 ![1](https://cloud.githubusercontent.com/assets/16044518/12169975/3477f7aa-b53d-11e5-84e2-fa984af9cf94.PNG)
+The user interface
+
+Click the link to enlarge the picture: 
+https://cloud.githubusercontent.com/assets/16044518/12169975/3477f7aa-b53d-11e5-84e2-fa984af9cf94.PNG
+
 ## The programmed scenario
 
 Imagine you are just started with your shift at the chemical plant. Everything looks normal. A worker wants to access an area closed with a door so stay alert and open the door in time!
 
 The pressure in a sensor gets dangerously high and turns red. It is so dangerous that you must activate a level 2 geofence. The person who just entered the ‘danger zone’ gets a message that he should leave the area. Automatically a employee who can fix the problem will get a message and goes from the mess hall to the sensor to fix the sensor.
 After a while the sensor turns green and you can decide to deactivate the geofence. The rest of the day went fine and no incidents emerged.
-
-
-https://cloud.githubusercontent.com/assets/16044518/12169975/3477f7aa-b53d-11e5-84e2-fa984af9cf94.PNG
