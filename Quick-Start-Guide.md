@@ -32,7 +32,12 @@ https://cloud.githubusercontent.com/assets/16044518/12169975/3477f7aa-b53d-11e5-
 
 ## The programmed scenario
 
-Imagine you are just started with your shift at the chemical plant. Everything looks normal. A worker wants to access an area closed with a door so stay alert and open the door in time!
+Imagine your shift just started at the chemical plant. Everything looks normal. A worker wants to access an closed area so stay alert and open the door in time!
 
-The pressure in a sensor gets dangerously high and turns red. It is so dangerous that you must activate a level 2 geofence. The person who just entered the ‘danger zone’ gets a message that he should leave the area. Automatically a employee who can fix the problem will get a message and goes from the mess hall to the sensor to fix the sensor.
-After a while the sensor turns green and you can decide to deactivate the geofence. The rest of the day went fine and no incidents emerged.
+The pressure in a sensor gets dangerously high and turns red. It shows up in the right image. It is so dangerous that you must activate a level 2 geofence. 
+
+The person who just entered the ‘danger zone’ (geofence) gets a warning message to leave the area. Automatically a repairman will get a message to fix the problem and leaves the mess hall.
+
+After a while the sensor turns green and you can decide to deactivate the geofence. 
+
+The rest of the day went fine and no incidents emerged. You went home reassured the chemical plant still works well.
